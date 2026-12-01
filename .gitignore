@@ -27,3 +27,6 @@ hs_err_pid*
 replay_pid*
 
 application-local*.*
+
+# private names for scripts/check_portability.py
+.skill-lint-private-terms
